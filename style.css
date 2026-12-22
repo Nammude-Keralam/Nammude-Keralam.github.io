@@ -2,7 +2,6 @@
    NAMMUDE — COMPLETE WEBSITE CSS
    Light / Dark Mode
    Responsive: Mobile • Tablet • Desktop
-   Membership Plans: Horizontal / Movable
 ========================================================= */
 
 
@@ -625,230 +624,6 @@ img {
     color: #697586;
 
     font-size: 0.94rem;
-}
-
-
-/* =========================================================
-   23. MEMBERSHIP / PRICING
-   HORIZONTAL MOVABLE TABS
-========================================================= */
-
-/*
-   IMPORTANT:
-   Your HTML should ideally have a wrapper around all
-   membership cards such as:
-
-   <div class="membership-plans">
-       <div class="membership-card">...</div>
-       <div class="membership-card">...</div>
-       <div class="membership-card">...</div>
-   </div>
-
-   The wrapper becomes horizontally scrollable.
-*/
-
-
-.membership-plans,
-.membership-grid,
-.membership-cards {
-    width: 100%;
-
-    display: flex;
-
-    flex-direction: row;
-
-    align-items: stretch;
-
-    gap: 20px;
-
-    overflow-x: auto;
-    overflow-y: hidden;
-
-    padding: 10px 4px 25px;
-
-    scroll-behavior: smooth;
-
-    scroll-snap-type: x mandatory;
-
-    -webkit-overflow-scrolling: touch;
-
-    scrollbar-width: thin;
-}
-
-
-/* Individual plan */
-
-.membership-plans .membership-card,
-.membership-grid .membership-card,
-.membership-cards .membership-card {
-    flex: 0 0 350px;
-
-    width: 350px;
-
-    max-width: 350px;
-
-    min-height: 390px;
-
-    margin: 0;
-
-    padding: 32px;
-
-    display: flex;
-    flex-direction: column;
-
-    align-items: flex-start;
-    justify-content: space-between;
-
-    gap: 20px;
-
-    border-radius: 22px;
-
-    background: linear-gradient(
-        135deg,
-        #1257d6,
-        #1749a7
-    );
-
-    color: #ffffff;
-
-    box-shadow: 0 20px 50px rgba(18, 87, 214, 0.20);
-
-    scroll-snap-align: start;
-
-    transition:
-        transform 0.25s ease,
-        box-shadow 0.25s ease;
-}
-
-.membership-plans .membership-card:hover,
-.membership-grid .membership-card:hover,
-.membership-cards .membership-card:hover {
-    transform: translateY(-6px);
-
-    box-shadow: 0 25px 55px rgba(18, 87, 214, 0.28);
-}
-
-
-/* Plan label */
-
-.plan-label {
-    font-size: 0.75rem;
-
-    font-weight: 800;
-
-    letter-spacing: 0.1em;
-
-    opacity: 0.8;
-
-    margin-bottom: 8px;
-}
-
-
-/* Price */
-
-.membership-card h3 {
-    font-size: 3rem;
-
-    line-height: 1;
-
-    margin-bottom: 18px;
-}
-
-.membership-card h3 span {
-    font-size: 0.95rem;
-
-    font-weight: 500;
-
-    opacity: 0.8;
-}
-
-
-/* Description */
-
-.membership-card p {
-    opacity: 0.9;
-
-    font-size: 0.95rem;
-}
-
-
-/* Last paragraph */
-
-.membership-card p:last-child {
-    max-width: 480px;
-
-    opacity: 0.88;
-
-    font-size: 0.95rem;
-}
-
-
-/* Button */
-
-.membership-card .primary-button {
-    background: #ffffff;
-
-    color: #1257d6;
-
-    box-shadow: none;
-
-    white-space: nowrap;
-
-    width: 100%;
-}
-
-.membership-card .primary-button:hover {
-    background: #f1f5ff;
-
-    transform: translateY(-2px);
-}
-
-
-/* =========================================================
-   MEMBERSHIP LIST
-========================================================= */
-
-.membership-card ul {
-    width: 100%;
-
-    padding-left: 20px;
-
-    margin: 5px 0;
-
-    color: #ffffff;
-
-    font-size: 0.9rem;
-}
-
-.membership-card li {
-    margin-bottom: 8px;
-}
-
-
-/* =========================================================
-   MEMBERSHIP SCROLLBAR
-========================================================= */
-
-.membership-plans::-webkit-scrollbar,
-.membership-grid::-webkit-scrollbar,
-.membership-cards::-webkit-scrollbar {
-    height: 7px;
-}
-
-.membership-plans::-webkit-scrollbar-track,
-.membership-grid::-webkit-scrollbar-track,
-.membership-cards::-webkit-scrollbar-track {
-    background: #e8eef8;
-
-    border-radius: 20px;
-}
-
-.membership-plans::-webkit-scrollbar-thumb,
-.membership-grid::-webkit-scrollbar-thumb,
-.membership-cards::-webkit-scrollbar-thumb {
-    background: #1257d6;
-
-    border-radius: 20px;
 }
 
 
@@ -1745,25 +1520,9 @@ body.dark-mode .step p {
 }
 
 
-/* MEMBERSHIP */
 
-body.dark-mode .membership-plans::-webkit-scrollbar-track,
-body.dark-mode .membership-grid::-webkit-scrollbar-track,
-body.dark-mode .membership-cards::-webkit-scrollbar-track {
-    background: #1e293b;
-}
 
-body.dark-mode .membership-plans::-webkit-scrollbar-thumb,
-body.dark-mode .membership-grid::-webkit-scrollbar-thumb,
-body.dark-mode .membership-cards::-webkit-scrollbar-thumb {
-    background: #4f83df;
-}
 
-body.dark-mode .membership-plans .membership-card,
-body.dark-mode .membership-grid .membership-card,
-body.dark-mode .membership-cards .membership-card {
-    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
-}
 
 
 /* REPORT SECTION */
@@ -1990,17 +1749,7 @@ body.dark-mode .success-message {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    /* MEMBERSHIP */
 
-    .membership-plans .membership-card,
-    .membership-grid .membership-card,
-    .membership-cards .membership-card {
-        flex-basis: 330px;
-
-        width: 330px;
-
-        max-width: 330px;
-    }
 }
 
 
@@ -2137,51 +1886,8 @@ body.dark-mode .success-message {
     }
 
 
-    /* -----------------------------------------------------
-       MEMBERSHIP — MOBILE HORIZONTAL SCROLL
-    ----------------------------------------------------- */
 
-    .membership-plans,
-    .membership-grid,
-    .membership-cards {
-        width: 100%;
 
-        display: flex;
-
-        flex-direction: row;
-
-        flex-wrap: nowrap;
-
-        gap: 15px;
-
-        overflow-x: auto;
-
-        overflow-y: hidden;
-
-        padding: 10px 5px 22px;
-
-        scroll-snap-type: x mandatory;
-
-        touch-action: pan-x;
-
-        -webkit-overflow-scrolling: touch;
-    }
-
-    .membership-plans .membership-card,
-    .membership-grid .membership-card,
-    .membership-cards .membership-card {
-        flex: 0 0 82vw;
-
-        width: 82vw;
-
-        max-width: 82vw;
-
-        min-height: 400px;
-
-        padding: 27px;
-
-        scroll-snap-align: center;
-    }
 
 
     /* -----------------------------------------------------
@@ -2313,21 +2019,7 @@ body.dark-mode .success-message {
     }
 
 
-    /* SMALL PHONE MEMBERSHIP */
 
-    .membership-plans .membership-card,
-    .membership-grid .membership-card,
-    .membership-cards .membership-card {
-        flex: 0 0 88vw;
-
-        width: 88vw;
-
-        max-width: 88vw;
-
-        min-height: 390px;
-
-        padding: 24px;
-    }
 
 
     /* SMALL PHONE QUESTION SPACING */
@@ -2531,4 +2223,40 @@ select:focus-visible {
 
 .social-links span {
     display: none !important;
+}
+
+/* Organization brand */
+.logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    flex-shrink: 0;
+    vertical-align: middle;
+    color: inherit;
+    text-decoration: none;
+}
+.logo img {
+    display: block;
+    flex: none;
+    width: auto;
+    height: 46px;
+}
+.brand-name {
+    display: block;
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, "Noto Sans Malayalam", "Nirmala UI", sans-serif;
+    font-size: 1.75rem;
+    font-weight: 400;
+    line-height: 1;
+    white-space: nowrap;
+}
+.brand-en { letter-spacing: -0.055em; }
+.brand-ml { display: none; letter-spacing: normal; line-height: 1.3; }
+html[lang="ml"] .brand-en { display: none; }
+html[lang="ml"] .brand-ml { display: inline; }
+@media (max-width: 600px) {
+    .logo { gap: 4px; }
+    .logo img { height: 40px; }
+    .brand-name { font-size: 1.4rem; }
 }
